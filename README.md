@@ -72,3 +72,7 @@ Regions must be: `East`, `West`, `South`, `Midwest`. Each region needs exactly 1
 - React Router v7
 - Vitest + Testing Library
 - No backend — fully client-side with localStorage
+
+## License
+
+[MIT](LICENSE)
